@@ -23,7 +23,7 @@ metadata:
 ก่อนแนะนำขั้นตอน ให้ตรวจไฟล์เหล่านี้:
 - `package.json`
 - `.env.example`
-- `prisma/schema.json`
+- `prisma/schema.prisma`
 - `Dockerfile`
 - `next.config.ts`
 

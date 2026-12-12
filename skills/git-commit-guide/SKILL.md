@@ -14,7 +14,7 @@ description: >
 ## Commit Message Format
 
 ```
-<type>(<scope>): <subject in Thai or English>
+<type>(<scope>): <subject in English>
 
 [optional body]
 ```
